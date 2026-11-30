@@ -26,7 +26,6 @@ public class Multiplication extends Binary{
         }
         return new Multiplication(lhs, rhs);
     }
-    
 } 
 
 

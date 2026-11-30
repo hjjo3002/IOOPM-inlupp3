@@ -62,14 +62,14 @@ public class Test{
     SymbolicExpression l1 = new Log(new Constant(1));
     SymbolicExpression c7 = new Constant(0.0);
 
-    SymbolicExpression d3 = new Division(new Constant(10), new Constant(2));
+    SymbolicExpression expression = new Division(new Constant(10), new Constant(2));
 
     Environment env = new Environment();
 
     testEvaluating(c3, c3, env);
     testEvaluating(c3, a3, env); // Tests if reducing a3 returns c3
     testEvaluating(c4, m3, env);
-    testEvaluating(c1, d3, env);
+    testEvaluating(c1, expression, env);
     testEvaluating(c6, s3, env);
     testEvaluating(c7, l1, env);
     testEvaluating(c5, d2, env);

@@ -35,7 +35,6 @@ public abstract class SymbolicExpression{
     public boolean isNamedConstant(){
         return false;
     }
-
     
     public boolean isQuit(){
         return false;
@@ -46,7 +45,4 @@ public abstract class SymbolicExpression{
     public boolean isClear(){
         return false;
     }
-
-
-    
 } 

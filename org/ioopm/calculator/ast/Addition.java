@@ -16,15 +16,16 @@ public class Addition extends Binary{
         return 50;
     }
 
+    
     @Override 
     public SymbolicExpression eval(Environment enviroment){
-        SymbolicExpression lhs = getLhs().eval(enviroment);
-        SymbolicExpression rhs = getRhs().eval(enviroment);
+        SymbolicExpression lhs = this.getLhs().eval(enviroment);
+        SymbolicExpression rhs = this.getRhs().eval(enviroment);
 
         if(lhs.isConstant() && rhs.isConstant()){
             return new Constant(rhs.getValue()+lhs.getValue());
         }
-        return this;
+        return new Addition(lhs, rhs);
     }
     
 }

@@ -18,7 +18,7 @@ public abstract class Binary extends SymbolicExpression {
             lhsString = "(" + lhsString + ")";
         }
         
-        if(rhs.getPriority()<this.getPriority()){
+        if(rhs.getPriority()<=this.getPriority()){
             rhsString = "(" + rhsString + ")";
         }
 

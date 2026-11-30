@@ -38,15 +38,10 @@ public class Calculator {
                     System.out.println(expression.eval(environment));
                 }
 
-
             } catch (Exception e) {
-                // TODO: handle exception
+                System.out.println(e);
                 System.out.println("try again");
             }
-            
-            
-
-
         }
     }
 }

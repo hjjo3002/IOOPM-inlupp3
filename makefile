@@ -8,6 +8,8 @@ test: all
 clean: 
 	rm -rf classes
 	find . -name "*.class" -type f -delete
+	
+run: all
+	java -cp classes org.ioopm.calculator.Calculator.Calculator
 
-
-.PHONY: all clean test
+.PHONY: all clean test run
